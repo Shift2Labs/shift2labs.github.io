@@ -156,13 +156,20 @@ a:hover {
   color: var(--ink);
 }
 
-.brand-mark {
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 50%;
-  object-fit: cover;
+.brand-mark,
+.hero-logo,
+.footer-mark {
+  max-width: none;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
   flex-shrink: 0;
-  box-shadow: var(--shadow-soft);
+  border-radius: 50%;
+}
+
+.brand-mark {
+  width: 28px;
+  height: 28px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 14%, transparent);
 }
 
 .brand-name {
@@ -267,12 +274,10 @@ a:hover {
 }
 
 .hero-logo {
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 68px;
+  height: 68px;
   margin: 0 0 1.15rem;
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: var(--shadow-soft);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent);
   animation: logo-settle 1.1s var(--ease) both;
 }
 
@@ -630,11 +635,9 @@ a:hover {
 }
 
 .footer-mark {
-  width: 1.25rem;
-  height: 1.25rem;
-  border-radius: 50%;
-  object-fit: cover;
-  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 12%, transparent);
 }
 
 .footer-copy {

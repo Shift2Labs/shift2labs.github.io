@@ -13,9 +13,10 @@ Static site served by **GitHub Pages** from the `main` branch (repository root).
 | `index.html` | Homepage |
 | `styles.css` | Shared styles (light/dark via `prefers-color-scheme`) |
 | `404.html` | Custom not-found page |
-| `assets/s2l-logo.jpg` | Shift 2 Labs logo (local; used in UI + Open Graph) |
-| `assets/favicon-32.png` | Browser tab favicon |
-| `assets/apple-touch-icon.png` | Apple touch icon |
+| `assets/s2l-logo.png` | Shift 2 Labs logo (transparent PNG for UI) |
+| `assets/s2l-og.jpg` | Open Graph / social share image (dark background) |
+| `assets/favicon-32.png` | Browser tab favicon (transparent) |
+| `assets/apple-touch-icon.png` | Apple touch icon (dark background) |
 | `CNAME` | Custom domain (`shift2labs.com`) |
 | `.nojekyll` | Bypass Jekyll processing on GitHub Pages |
 
